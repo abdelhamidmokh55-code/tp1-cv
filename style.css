@@ -446,6 +446,13 @@ button:focus-visible {
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .cv__contact-lien,
+  .cv__theme {
+    transition: none;
+  }
+}
+
 /* Impression A4 */
 @media print {
   @page {
@@ -477,6 +484,8 @@ button:focus-visible {
     border: 0;
     border-radius: 0;
     box-shadow: none;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
   }
 
   .cv__skip,
